@@ -12,6 +12,7 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 | 06 | [Comandos de orientación](Clase_06_Comandos_Orientacion/) | Completada |
 | 07 | [Comandos de navegación](Clase_07_Comandos_Navegacion/) | Completada |
 | 08 | [Ruta absoluta y relativa](Clase_08_Ruta_Absoluta_Relativa/) | Completada |
+| 09 | [Otros comandos básicos](Clase_09_Otros_Comandos_Basicos/) | Completada |
 
 ## Conocimientos adquiridos
 
@@ -34,6 +35,14 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 - Navegación mediante rutas absolutas y relativas.
 - Diferenciación entre la raíz del sistema Linux y la raíz del repositorio.
 - Identificación y resolución de errores de navegación relacionados con el directorio actual.
+- Identificación del usuario actual mediante `whoami`.
+- Visualización del calendario mediante `cal`.
+- Consulta de la fecha y hora del sistema mediante `date`.
+- Consulta del tiempo de funcionamiento y carga del sistema mediante `uptime`.
+- Identificación del nombre del equipo mediante `hostname`.
+- Identificación del kernel mediante `uname`.
+- Consulta de información detallada del sistema y su arquitectura mediante `uname -a`.
+- Limpieza de la terminal mediante `clear` sin eliminar el historial de Bash.
 
 ## Entorno de trabajo
 

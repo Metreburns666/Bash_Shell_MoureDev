@@ -42,6 +42,7 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 - [Clase 06 — Comandos de orientación](Modulo_02_Primeros_Pasos/Clase_06_Comandos_Orientacion/) — Completada.
 - [Clase 07 — Comandos de navegación](Modulo_02_Primeros_Pasos/Clase_07_Comandos_Navegacion/) — Completada.
 - [Clase 08 — Ruta absoluta y relativa](Modulo_02_Primeros_Pasos/Clase_08_Ruta_Absoluta_Relativa/) — Completada.
+- [Clase 09 — Otros comandos básicos](Modulo_02_Primeros_Pasos/Clase_09_Otros_Comandos_Basicos/) — Completada.
 
 **Estado:** En curso.
 
@@ -58,9 +59,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 01/12/2026.
-- Clases completadas: 8.
+- Clases completadas: 9.
 - Módulos completados: 1.
 - Evaluaciones aprobadas: 1.
-- Última clase completada: Clase 08 — Ruta absoluta y relativa.
+- Última clase completada: Clase 09 — Otros comandos básicos.
 - Estado general: En curso.
 
