@@ -11,6 +11,7 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 | 05 | [Hola mundo](Clase_05_Hola_Mundo/) | Completada |
 | 06 | [Comandos de orientación](Clase_06_Comandos_Orientacion/) | Completada |
 | 07 | [Comandos de navegación](Clase_07_Comandos_Navegacion/) | Completada |
+| 08 | [Ruta absoluta y relativa](Clase_08_Ruta_Absoluta_Relativa/) | Completada |
 
 ## Conocimientos adquiridos
 
@@ -27,6 +28,12 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 - Autocompletado de comandos y rutas mediante `TAB`.
 - Uso de la virgulilla (`~`) mediante `AltGr + +` en mi teclado.
 - Creación y ejecución de scripts básicos de Bash.
+- Comprensión de las diferencias entre rutas absolutas y relativas.
+- Identificación de la raíz del sistema de archivos mediante `/`.
+- Acceso a la raíz del sistema mediante `cd /`.
+- Navegación mediante rutas absolutas y relativas.
+- Diferenciación entre la raíz del sistema Linux y la raíz del repositorio.
+- Identificación y resolución de errores de navegación relacionados con el directorio actual.
 
 ## Entorno de trabajo
 
