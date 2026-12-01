@@ -38,8 +38,9 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 ### Módulo 2 — Primeros pasos
 
-- Clase 05 — Hola mundo.
-- Clase 06 — Comandos de orientación.
+- [Clase 05 — Hola mundo](Modulo_02_Primeros_Pasos/Clase_05_Hola_Mundo/) — Completada.
+- [Clase 06 — Comandos de orientación](Modulo_02_Primeros_Pasos/Clase_06_Comandos_Orientacion/) — Completada.
+- [Clase 07 — Comandos de navegación](Modulo_02_Primeros_Pasos/Clase_07_Comandos_Navegacion/) — Completada.
 
 **Estado:** En curso.
 
@@ -55,4 +56,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 ## Progreso
 
 - Fecha de inicio: 30/11/2026.
+- Última actualización: 01/12/2026.
+- Clases completadas: 7.
+- Módulos completados: 1.
+- Evaluaciones aprobadas: 1.
+- Última clase completada: Clase 07 — Comandos de navegación.
 - Estado general: En curso.
