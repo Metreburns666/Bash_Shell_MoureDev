@@ -13,6 +13,9 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 | 07 | [Comandos de navegación](Clase_07_Comandos_Navegacion/) | Completada |
 | 08 | [Ruta absoluta y relativa](Clase_08_Ruta_Absoluta_Relativa/) | Completada |
 | 09 | [Otros comandos básicos](Clase_09_Otros_Comandos_Basicos/) | Completada |
+| 10 | [Anatomía del comando](Clase_10_Anatomia_Del_Comando/) | Completada |
+| 11 | [Ayuda y documentación](Clase_11_Ayuda_Documentacion/) | Completada |
+| 12 | [Ejercicios: Primeros pasos](Clase_12_Ejercicios_Primeros_Pasos/) | Completada |
 
 ## Conocimientos adquiridos
 
@@ -44,6 +47,12 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 - Consulta de información detallada del sistema y su arquitectura mediante `uname -a`.
 - Limpieza de la terminal mediante `clear` sin eliminar el historial de Bash.
 
+- Comprensión de la anatomía de un comando: comando, opciones y argumentos.
+- Combinación de opciones de comandos.
+- Consulta de documentación mediante `man`, `--help` y `help`.
+- Diferenciación entre comandos internos y externos de Bash.
+- Resolución de los 10 ejercicios oficiales del módulo.
+
 ## Entorno de trabajo
 
 - Windows 11.
@@ -54,6 +63,10 @@ En este módulo se estudian los primeros comandos de Bash, la interacción con l
 
 ## Estado del módulo
 
-**Estado:** En curso.
+**Estado:** Finalizado.
 
-La documentación se actualizará a medida que se completen las clases del módulo.
+- Clases completadas: 8/8.
+- Ejercicios resueltos: 10/10.
+- Calificación práctica: 10/10.
+- Test de conocimientos: aprobado.
+- Fecha de finalización: 02/12/2026.
