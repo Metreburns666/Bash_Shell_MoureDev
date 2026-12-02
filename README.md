@@ -49,6 +49,16 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 **Estado:** Finalizado. Evaluación aprobada.
 
+### Módulo 3 — Gestión de archivos
+
+- [Clase 13 — Sistema de archivos Unix](Modulo_03_Gestion_De_Archivos/Clase_13_Sistema_De_Archivos_Unix/) — Completada.
+- [Clase 14 — Manipulación de archivos y directorios](Modulo_03_Gestion_De_Archivos/Clase_14_Manipulacion_De_Archivos_Y_Directorios/) — Completada.
+- [Clase 15 — Wildcards](Modulo_03_Gestion_De_Archivos/Clase_15_Wildcards/) — Completada.
+- [Clase 16 — Listados avanzados](Modulo_03_Gestion_De_Archivos/Clase_16_Listados_Avanzados/) — Completada.
+- [Clase 17 — Ejercicios: Gestión de archivos](Modulo_03_Gestion_De_Archivos/Clase_17_Ejercicios_Gestion_De_Archivos/) — Completada.
+
+**Estado:** Finalizado. Evaluación aprobada (100%).
+
 ## Recursos oficiales
 
 - [Curso oficial de MoureDev](https://campus.mouredev.pro/courses/bash-desde-cero)
@@ -62,9 +72,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 02/12/2026.
-- Clases completadas: 12.
-- Módulos completados: 2.
-- Evaluaciones aprobadas: 2.
-- Última clase completada: Clase 12 — Ejercicios: Primeros pasos.
+- Clases completadas: 17.
+- Módulos completados: 3.
+- Evaluaciones aprobadas: 3.
+- Última clase completada: Clase 17 — Ejercicios: Gestión de archivos.
 - Estado general: En curso.
 
