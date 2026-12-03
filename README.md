@@ -59,6 +59,16 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 **Estado:** Finalizado. Evaluación aprobada (100%).
 
+### Módulo 4 — Comandos avanzados
+
+- [Clase 18 — Lectura de archivos](Modulo_04_Comandos_Avanzados/Clase_18_Lectura_De_Archivos/) — Completada.
+- [Clase 19 — Búsqueda y recuento](Modulo_04_Comandos_Avanzados/Clase_19_Busqueda_Y_Recuento/) — Completada.
+- [Clase 20 — Redirecciones y pipes](Modulo_04_Comandos_Avanzados/Clase_20_Redirecciones_Y_Pipes/) — Completada.
+- [Clase 21 — Variables de entorno](Modulo_04_Comandos_Avanzados/Clase_21_Variables_De_Entorno/) — Completada.
+- [Clase 22 — Ejercicios: Comandos avanzados](Modulo_04_Comandos_Avanzados/Clase_22_Ejercicios_Comandos_Avanzados/) — Completada.
+
+**Estado:** Finalizado. Evaluación práctica 100/100 y test oficial 10/10 (100%).
+
 ## Recursos oficiales
 
 - [Curso oficial de MoureDev](https://campus.mouredev.pro/courses/bash-desde-cero)
@@ -71,10 +81,10 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 ## Progreso
 
 - Fecha de inicio: 30/11/2026.
-- Última actualización: 02/12/2026.
-- Clases completadas: 17.
-- Módulos completados: 3.
-- Evaluaciones aprobadas: 3.
-- Última clase completada: Clase 17 — Ejercicios: Gestión de archivos.
+- Última actualización: 03/12/2026.
+- Clases completadas: 22.
+- Módulos completados: 4.
+- Evaluaciones aprobadas: 4.
+- Última clase completada: Clase 22 — Ejercicios: Comandos avanzados.
 - Estado general: En curso.
 
