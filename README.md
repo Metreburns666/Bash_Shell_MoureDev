@@ -69,6 +69,16 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 **Estado:** Finalizado. Evaluación práctica 100/100 y test oficial 10/10 (100%).
 
+### Módulo 5 — Editores básicos
+
+- [Clase 23 — Editores básicos](Modulo_05_Editores_Basicos/Clase_23_Editores_Basicos/) — Completada.
+- [Clase 24 — Nano](Modulo_05_Editores_Basicos/Clase_24_Nano/) — Completada.
+- [Clase 25 — Vim](Modulo_05_Editores_Basicos/Clase_25_Vim/) — Completada.
+- [Clase 26 — Otros editores](Modulo_05_Editores_Basicos/Clase_26_Otros_Editores/) — Completada.
+- [Clase 27 — Ejercicios: Editores básicos](Modulo_05_Editores_Basicos/Clase_27_Ejercicios_Editores_Basicos/) — Completada.
+
+**Estado:** Finalizado. Evaluación mixta 100/100 y test oficial 10/10 (100%).
+
 ## Recursos oficiales
 
 - [Curso oficial de MoureDev](https://campus.mouredev.pro/courses/bash-desde-cero)
@@ -81,10 +91,10 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 ## Progreso
 
 - Fecha de inicio: 30/11/2026.
-- Última actualización: 03/12/2026.
-- Clases completadas: 22.
-- Módulos completados: 4.
-- Evaluaciones aprobadas: 4.
-- Última clase completada: Clase 22 — Ejercicios: Comandos avanzados.
+- Última actualización: 07/12/2026.
+- Clases completadas: 27.
+- Módulos completados: 5.
+- Evaluaciones aprobadas: 5.
+- Última clase completada: Clase 27 — Ejercicios: Editores básicos.
 - Estado general: En curso.
 
