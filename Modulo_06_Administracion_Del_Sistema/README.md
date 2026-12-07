@@ -1,0 +1,28 @@
+# Módulo 6 - Administración del sistema
+
+## Descripción
+
+Este módulo introduce los fundamentos de la
+administración del sistema en Unix/Linux mediante
+Bash y la terminal.
+
+## Contenido
+
+| Clase | Tema | Estado |
+| --- | --- | --- |
+| 28 | [Tipos de permiso y usuarios](Clase_28_Tipos_De_Permiso_Y_Usuarios/) | Completada |
+| 29 | Anatomía de los permisos | Pendiente |
+| 30 | Modificación de permisos | Pendiente |
+| 31 | Máscara de permisos | Pendiente |
+| 32 | Superusuario | Pendiente |
+| 33 | Ejercicios: Administración del sistema | Pendiente |
+
+## Progreso
+
+- Fecha de inicio: 07/12/2026.
+- Última actualización: 07/12/2026.
+- Clases completadas: 1/6.
+- Progreso académico: 16,7 %.
+- Evaluación práctica del módulo: pendiente.
+- Test oficial: pendiente.
+- Estado: en curso.
