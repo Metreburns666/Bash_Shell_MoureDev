@@ -15,14 +15,14 @@ Bash y la terminal.
 | 30 | [Modificación de permisos](Clase_30_Modificacion_De_Permisos/) | Completada |
 | 31 | [Máscara de permisos](Clase_31_Mascara_De_Permisos/) | Completada |
 | 32 | [Superusuario](Clase_32_Superusuario/) | Completada |
-| 33 | Ejercicios: Administración del sistema | Pendiente |
+| 33 | [Ejercicios: Administración del sistema](Clase_33_Ejercicios_Administracion_Del_Sistema/) | Completada |
 
 ## Progreso
 
 - Fecha de inicio: 07/12/2026.
 - Última actualización: 07/12/2026.
-- Clases completadas: 5/6.
-- Progreso académico: 83,33 %.
-- Evaluación práctica del módulo: pendiente.
-- Test oficial: pendiente.
-- Estado: en curso.
+- Clases completadas: 6/6.
+- Progreso académico: 100 %.
+- Evaluación práctica del módulo: 100/100.
+- Test oficial: aprobado, 10/10 (100 %).
+- Estado: finalizado.

@@ -86,9 +86,9 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 - [Clase 30 — Modificación de permisos](Modulo_06_Administracion_Del_Sistema/Clase_30_Modificacion_De_Permisos/) — Completada.
 - [Clase 31 — Máscara de permisos](Modulo_06_Administracion_Del_Sistema/Clase_31_Mascara_De_Permisos/) — Completada.
 - [Clase 32 — Superusuario](Modulo_06_Administracion_Del_Sistema/Clase_32_Superusuario/) — Completada.
-- Clase 33 — Ejercicios: Administración del sistema — Pendiente.
+- [Clase 33 — Ejercicios: Administración del sistema](Modulo_06_Administracion_Del_Sistema/Clase_33_Ejercicios_Administracion_Del_Sistema/) — Completada.
 
-**Estado:** En curso. Progreso: 5/6 clases (83,33 %).
+**Estado:** Finalizado. Evaluación práctica 100/100 y test oficial 10/10 (100%).
 
 ## Recursos oficiales
 
@@ -103,9 +103,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 07/12/2026.
-- Clases completadas: 32.
-- Módulos completados: 5.
-- Evaluaciones aprobadas: 5.
-- Última clase completada: Clase 32 — Superusuario.
+- Clases completadas: 33.
+- Módulos completados: 6.
+- Evaluaciones aprobadas: 6.
+- Última clase completada: Clase 33 — Ejercicios: Administración del sistema.
 - Estado general: En curso.
 
