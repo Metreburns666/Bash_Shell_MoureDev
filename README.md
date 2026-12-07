@@ -82,13 +82,13 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 ### Módulo 6 — Administración del sistema
 
 - [Clase 28 — Tipos de permiso y usuarios](Modulo_06_Administracion_Del_Sistema/Clase_28_Tipos_De_Permiso_Y_Usuarios/) — Completada.
-- Clase 29 — Anatomía de los permisos — Pendiente.
+- [Clase 29 — Anatomía de los permisos](Modulo_06_Administracion_Del_Sistema/Clase_29_Anatomia_De_Los_Permisos/) — Completada.
 - Clase 30 — Modificación de permisos — Pendiente.
 - Clase 31 — Máscara de permisos — Pendiente.
 - Clase 32 — Superusuario — Pendiente.
 - Clase 33 — Ejercicios: Administración del sistema — Pendiente.
 
-**Estado:** En curso. Progreso: 1/6 clases (16,7 %).
+**Estado:** En curso. Progreso: 2/6 clases (33,3 %).
 
 ## Recursos oficiales
 
@@ -103,9 +103,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 07/12/2026.
-- Clases completadas: 28.
+- Clases completadas: 29.
 - Módulos completados: 5.
 - Evaluaciones aprobadas: 5.
-- Última clase completada: Clase 28 — Tipos de permiso y usuarios.
+- Última clase completada: Clase 29 — Anatomía de los permisos.
 - Estado general: En curso.
 

@@ -11,7 +11,7 @@ Bash y la terminal.
 | Clase | Tema | Estado |
 | --- | --- | --- |
 | 28 | [Tipos de permiso y usuarios](Clase_28_Tipos_De_Permiso_Y_Usuarios/) | Completada |
-| 29 | Anatomía de los permisos | Pendiente |
+| 29 | [Anatomía de los permisos](Clase_29_Anatomia_De_Los_Permisos/) | Completada |
 | 30 | Modificación de permisos | Pendiente |
 | 31 | Máscara de permisos | Pendiente |
 | 32 | Superusuario | Pendiente |
@@ -21,8 +21,8 @@ Bash y la terminal.
 
 - Fecha de inicio: 07/12/2026.
 - Última actualización: 07/12/2026.
-- Clases completadas: 1/6.
-- Progreso académico: 16,7 %.
+- Clases completadas: 2/6.
+- Progreso académico: 33,3 %.
 - Evaluación práctica del módulo: pendiente.
 - Test oficial: pendiente.
 - Estado: en curso.
