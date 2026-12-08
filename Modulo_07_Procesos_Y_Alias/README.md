@@ -20,8 +20,8 @@ y la utilización de alias en Bash.
 - [x] [Clase 35 - Trabajos (Jobs)](Clase_35_Trabajos/)
 - [x] [Clase 36 - Historial](Clase_36_Historial/)
 - [x] [Clase 37 - Alias](Clase_37_Alias/)
-- [ ] Clase 38 - Ejercicios: Procesos y Alias.
-- [ ] Test oficial de conocimientos.
+- [x] [Clase 38 - Ejercicios: Procesos y Alias](Clase_38_Ejercicios_Procesos_Y_Alias/)
+- [x] Test oficial de conocimientos (10/10 - 100%).
 
 ## Comandos estudiados
 
@@ -41,6 +41,7 @@ y la utilización de alias en Bash.
 | `bg %1` | Reanudar un trabajo en segundo plano. |
 | `fg %1` | Llevar un trabajo al primer plano. |
 | `sleep` | Esperar durante un tiempo determinado. |
+| `pgrep -fl sleep` | Buscar procesos por su línea de comandos y mostrar PID y nombre. |
 | `kill PID` | Solicitar la terminación de un proceso. |
 | `kill -9 PID` | Forzar la terminación de un proceso. |
 | `history` | Mostrar el historial de comandos. |
@@ -68,7 +69,11 @@ y la utilización de alias en Bash.
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 4/5.
-- Progreso académico: 80%.
-- Test oficial: Pendiente.
-- Estado: En curso.
+- Clases completadas: 5/5.
+- Progreso académico: 100%.
+- Ejercicios oficiales resueltos: 10/10.
+- Correctos sin ayuda: 9/10.
+- Correcciones de sintaxis: 1.
+- Test oficial: Aprobado (10/10 - 100%).
+- Fecha de finalización: 08/12/2026.
+- Estado: Finalizado.

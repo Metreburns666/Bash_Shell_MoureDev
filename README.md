@@ -96,9 +96,9 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 - [Clase 35 — Trabajos (Jobs)](Modulo_07_Procesos_Y_Alias/Clase_35_Trabajos/) — Completada.
 - [Clase 36 — Historial](Modulo_07_Procesos_Y_Alias/Clase_36_Historial/) — Completada.
 - [Clase 37 — Alias](Modulo_07_Procesos_Y_Alias/Clase_37_Alias/) — Completada.
-- Clase 38 — Ejercicios: Procesos y Alias — Pendiente.
+- [Clase 38 — Ejercicios: Procesos y Alias](Modulo_07_Procesos_Y_Alias/Clase_38_Ejercicios_Procesos_Y_Alias/) — Completada.
 
-**Estado:** En curso. Progreso académico: 4/5 clases (80%).
+**Estado:** Finalizado. Ejercicios resueltos 10/10 y test oficial 10/10 (100%).
 
 ## Recursos oficiales
 
@@ -113,9 +113,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 37.
-- Módulos completados: 6.
-- Evaluaciones aprobadas: 6.
-- Última clase completada: Clase 37 — Alias.
+- Clases completadas: 38.
+- Módulos completados: 7.
+- Evaluaciones aprobadas: 7.
+- Última clase completada: Clase 38 — Ejercicios: Procesos y Alias.
 - Estado general: En curso.
 
