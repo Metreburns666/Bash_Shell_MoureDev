@@ -100,6 +100,21 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 **Estado:** Finalizado. Ejercicios resueltos 10/10 y test oficial 10/10 (100%).
 
+### Módulo 8 — Scripting
+
+- [Clase 39 — Scripting](Modulo_08_Scripting/Clase_39_Scripting/) — Completada.
+- Clase 40 — Lectura de datos — Pendiente.
+- Clase 41 — Argumentos y parámetros — Pendiente.
+- Clase 42 — Ejercicios: Scripting — Pendiente.
+
+**Estado:** En curso. Progreso: 1/4 clases (25%).
+
+## Scripts desarrollados
+
+Directorio destinado a almacenar los scripts personales desarrollados durante el curso.
+
+- [script.sh](Scripts/script.sh) — Primer script en Bash (Clase 39).
+
 ## Recursos oficiales
 
 - [Curso oficial de MoureDev](https://campus.mouredev.pro/courses/bash-desde-cero)
@@ -113,9 +128,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 38.
+- Clases completadas: 39.
 - Módulos completados: 7.
 - Evaluaciones aprobadas: 7.
-- Última clase completada: Clase 38 — Ejercicios: Procesos y Alias.
+- Última clase completada: Clase 39 — Scripting.
 - Estado general: En curso.
 
