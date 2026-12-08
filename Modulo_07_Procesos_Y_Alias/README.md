@@ -18,7 +18,7 @@ y la utilización de alias en Bash.
 
 - [x] [Clase 34 - Procesos](Clase_34_Procesos/)
 - [x] [Clase 35 - Trabajos (Jobs)](Clase_35_Trabajos/)
-- [ ] Clase 36 - Historial.
+- [x] [Clase 36 - Historial](Clase_36_Historial/)
 - [ ] Clase 37 - Alias.
 - [ ] Clase 38 - Ejercicios: Procesos y Alias.
 - [ ] Test oficial de conocimientos.
@@ -43,6 +43,15 @@ y la utilización de alias en Bash.
 | `sleep` | Esperar durante un tiempo determinado. |
 | `kill PID` | Solicitar la terminación de un proceso. |
 | `kill -9 PID` | Forzar la terminación de un proceso. |
+| `history` | Mostrar el historial de comandos. |
+| `!!` | Repetir el último comando. |
+| `!10` | Ejecutar una entrada del historial por número. |
+| `!ls` | Ejecutar el último comando que comenzó con ls. |
+| `history 10` | Mostrar las últimas diez entradas. |
+| `Ctrl + R` | Buscar comandos en el historial. |
+| `!!:p` | Previsualizar el último comando. |
+| `!10:p` | Previsualizar una entrada por número. |
+| `!ls:p` | Previsualizar una entrada por prefijo. |
 
 ## Herramientas incorporadas
 
@@ -52,7 +61,7 @@ y la utilización de alias en Bash.
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 2/5.
-- Progreso académico: 40%.
+- Clases completadas: 3/5.
+- Progreso académico: 60%.
 - Test oficial: Pendiente.
 - Estado: En curso.
