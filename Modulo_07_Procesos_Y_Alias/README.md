@@ -17,7 +17,7 @@ y la utilización de alias en Bash.
 ## Contenido
 
 - [x] [Clase 34 - Procesos](Clase_34_Procesos/)
-- [ ] Clase 35 - Trabajos (Jobs).
+- [x] [Clase 35 - Trabajos (Jobs)](Clase_35_Trabajos/)
 - [ ] Clase 36 - Historial.
 - [ ] Clase 37 - Alias.
 - [ ] Clase 38 - Ejercicios: Procesos y Alias.
@@ -36,6 +36,13 @@ y la utilización de alias en Bash.
 | `du` | Espacio ocupado en disco. |
 | `du -sh` | Tamaño total del directorio actual. |
 | `du -sh *` | Tamaño de cada elemento visible. |
+| `jobs` | Listar trabajos de la sesión actual. |
+| `Ctrl + Z` | Suspender un trabajo. |
+| `bg %1` | Reanudar un trabajo en segundo plano. |
+| `fg %1` | Llevar un trabajo al primer plano. |
+| `sleep` | Esperar durante un tiempo determinado. |
+| `kill PID` | Solicitar la terminación de un proceso. |
+| `kill -9 PID` | Forzar la terminación de un proceso. |
 
 ## Herramientas incorporadas
 
@@ -45,7 +52,7 @@ y la utilización de alias en Bash.
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 1/5.
-- Progreso académico: 20%.
+- Clases completadas: 2/5.
+- Progreso académico: 40%.
 - Test oficial: Pendiente.
 - Estado: En curso.
