@@ -10,7 +10,7 @@ y manejo de argumentos y parámetros.
 
 - [x] [Clase 39 — Scripting](Clase_39_Scripting/)
 - [x] [Clase 40 — Lectura de datos](Clase_40_Lectura_De_Datos/)
-- [ ] Clase 41 — Argumentos y parámetros.
+- [x] [Clase 41 — Argumentos y parámetros](Clase_41_Argumentos_Y_Parametros/)
 - [ ] Clase 42 — Ejercicios: Scripting.
 - [ ] Test oficial de conocimientos.
 
@@ -40,6 +40,13 @@ y manejo de argumentos y parámetros.
 - Opción -p para mostrar un prompt.
 - Opción -s para ocultar la entrada.
 - Almacenamiento de datos introducidos por el usuario.
+- Argumentos desde la línea de comandos.
+- Parámetros posicionales.
+- Acceso al nombre del script mediante $0.
+- Acceso a argumentos individuales mediante $1 y $2.
+- Recuento de argumentos mediante $#.
+- Acceso a todos los argumentos mediante $@.
+- Utilización de comillas en argumentos con espacios.
 
 ## Scripts desarrollados
 
@@ -48,13 +55,14 @@ ubicado en la raíz del repositorio.
 
 - [script.sh](../Scripts/script.sh) — Primer script en Bash.
 - [read_script.sh](../Scripts/read_script.sh) — Lectura interactiva de datos.
+- [params_script.sh](../Scripts/params_script.sh) — Argumentos y parámetros.
 
 ## Progreso
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 2/4.
-- Progreso: 50%.
+- Clases completadas: 3/4.
+- Progreso: 75%.
 - Ejercicios oficiales: Pendientes.
 - Test oficial: Pendiente.
 - Estado: En curso.

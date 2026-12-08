@@ -1,0 +1,7 @@
+#!/bin/bash
+
+echo "El nombre del script es: $0"
+echo "El primer parametro es: $1"
+echo "El segundo parametro es: $2"
+echo "El numero de parametros es: $#"
+echo "Todos los argumentos: $@"
