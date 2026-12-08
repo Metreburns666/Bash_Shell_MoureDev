@@ -19,7 +19,7 @@ y la utilización de alias en Bash.
 - [x] [Clase 34 - Procesos](Clase_34_Procesos/)
 - [x] [Clase 35 - Trabajos (Jobs)](Clase_35_Trabajos/)
 - [x] [Clase 36 - Historial](Clase_36_Historial/)
-- [ ] Clase 37 - Alias.
+- [x] [Clase 37 - Alias](Clase_37_Alias/)
 - [ ] Clase 38 - Ejercicios: Procesos y Alias.
 - [ ] Test oficial de conocimientos.
 
@@ -52,6 +52,13 @@ y la utilización de alias en Bash.
 | `!!:p` | Previsualizar el último comando. |
 | `!10:p` | Previsualizar una entrada por número. |
 | `!ls:p` | Previsualizar una entrada por prefijo. |
+| `alias` | Listar los alias existentes. |
+| `alias ll='ls -l'` | Crear un alias. |
+| `alias ll` | Consultar un alias específico. |
+| `unalias ll` | Eliminar un alias. |
+| `nano ~/.bashrc` | Editar la configuración de Bash. |
+| `source ~/.bashrc` | Recargar la configuración. |
+| `command ls` | Ejecutar ls sin expandir su alias. |
 
 ## Herramientas incorporadas
 
@@ -61,7 +68,7 @@ y la utilización de alias en Bash.
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 3/5.
-- Progreso académico: 60%.
+- Clases completadas: 4/5.
+- Progreso académico: 80%.
 - Test oficial: Pendiente.
 - Estado: En curso.
