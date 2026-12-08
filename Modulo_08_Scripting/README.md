@@ -11,8 +11,8 @@ y manejo de argumentos y parámetros.
 - [x] [Clase 39 — Scripting](Clase_39_Scripting/)
 - [x] [Clase 40 — Lectura de datos](Clase_40_Lectura_De_Datos/)
 - [x] [Clase 41 — Argumentos y parámetros](Clase_41_Argumentos_Y_Parametros/)
-- [ ] Clase 42 — Ejercicios: Scripting.
-- [ ] Test oficial de conocimientos.
+- [x] [Clase 42 — Ejercicios: Scripting](Clase_42_Ejercicios_Scripting/)
+- [x] Test oficial de conocimientos.
 
 ## Objetivos
 
@@ -47,6 +47,8 @@ y manejo de argumentos y parámetros.
 - Recuento de argumentos mediante $#.
 - Acceso a todos los argumentos mediante $@.
 - Utilización de comillas en argumentos con espacios.
+- Aplicación de redirecciones de salida desde scripts.
+- Reutilización de soluciones y combinación de comandos.
 
 ## Scripts desarrollados
 
@@ -61,8 +63,13 @@ ubicado en la raíz del repositorio.
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 3/4.
-- Progreso: 75%.
-- Ejercicios oficiales: Pendientes.
-- Test oficial: Pendiente.
-- Estado: En curso.
+- Clases completadas: 4/4.
+- Progreso: 100%.
+- Ejercicios oficiales: 10/10 completados.
+- Correctos sin ayuda: 7.
+- Correctos con correcciones: 2.
+- Resueltos con ayuda: 1.
+- Modalidad de ejercicios: Conceptual.
+- Test oficial: 10/10 (100%).
+- Evaluación: Aprobada.
+- Estado: Finalizado.

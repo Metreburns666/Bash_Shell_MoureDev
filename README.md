@@ -105,9 +105,9 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 - [Clase 39 — Scripting](Modulo_08_Scripting/Clase_39_Scripting/) — Completada.
 - [Clase 40 — Lectura de datos](Modulo_08_Scripting/Clase_40_Lectura_De_Datos/) — Completada.
 - [Clase 41 — Argumentos y parámetros](Modulo_08_Scripting/Clase_41_Argumentos_Y_Parametros/) — Completada.
-- Clase 42 — Ejercicios: Scripting — Pendiente.
+- [Clase 42 — Ejercicios: Scripting](Modulo_08_Scripting/Clase_42_Ejercicios_Scripting/) — Completada.
 
-**Estado:** En curso. Progreso: 3/4 clases (75%).
+**Estado:** Finalizado. Ejercicios completados 10/10 y test oficial 10/10 (100%).
 
 ## Scripts desarrollados
 
@@ -130,9 +130,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 41.
-- Módulos completados: 7.
-- Evaluaciones aprobadas: 7.
-- Última clase completada: Clase 41 — Argumentos y parámetros.
+- Clases completadas: 42.
+- Módulos completados: 8.
+- Evaluaciones aprobadas: 8.
+- Última clase completada: Clase 42 — Ejercicios: Scripting.
 - Estado general: En curso.
 
