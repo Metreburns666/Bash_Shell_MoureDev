@@ -90,6 +90,16 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 **Estado:** Finalizado. Evaluación práctica 100/100 y test oficial 10/10 (100%).
 
+### Módulo 7 — Procesos y Alias
+
+- [Clase 34 — Procesos](Modulo_07_Procesos_Y_Alias/Clase_34_Procesos/) — Completada.
+- Clase 35 — Trabajos (Jobs) — Pendiente.
+- Clase 36 — Historial — Pendiente.
+- Clase 37 — Alias — Pendiente.
+- Clase 38 — Ejercicios: Procesos y Alias — Pendiente.
+
+**Estado:** En curso. Progreso académico: 1/5 clases (20%).
+
 ## Recursos oficiales
 
 - [Curso oficial de MoureDev](https://campus.mouredev.pro/courses/bash-desde-cero)
@@ -102,10 +112,10 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 ## Progreso
 
 - Fecha de inicio: 30/11/2026.
-- Última actualización: 07/12/2026.
-- Clases completadas: 33.
+- Última actualización: 08/12/2026.
+- Clases completadas: 34.
 - Módulos completados: 6.
 - Evaluaciones aprobadas: 6.
-- Última clase completada: Clase 33 — Ejercicios: Administración del sistema.
+- Última clase completada: Clase 34 — Procesos.
 - Estado general: En curso.
 
