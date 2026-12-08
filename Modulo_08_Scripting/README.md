@@ -9,7 +9,7 @@ y manejo de argumentos y parámetros.
 ## Contenido del módulo
 
 - [x] [Clase 39 — Scripting](Clase_39_Scripting/)
-- [ ] Clase 40 — Lectura de datos.
+- [x] [Clase 40 — Lectura de datos](Clase_40_Lectura_De_Datos/)
 - [ ] Clase 41 — Argumentos y parámetros.
 - [ ] Clase 42 — Ejercicios: Scripting.
 - [ ] Test oficial de conocimientos.
@@ -35,6 +35,11 @@ y manejo de argumentos y parámetros.
 - Declaración y expansión de variables.
 - Operaciones aritméticas mediante let.
 - Expansión aritmética.
+- Lectura interactiva de datos.
+- Comando read.
+- Opción -p para mostrar un prompt.
+- Opción -s para ocultar la entrada.
+- Almacenamiento de datos introducidos por el usuario.
 
 ## Scripts desarrollados
 
@@ -42,13 +47,14 @@ Los scripts personales se almacenan en el directorio Scripts,
 ubicado en la raíz del repositorio.
 
 - [script.sh](../Scripts/script.sh) — Primer script en Bash.
+- [read_script.sh](../Scripts/read_script.sh) — Lectura interactiva de datos.
 
 ## Progreso
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 1/4.
-- Progreso: 25%.
+- Clases completadas: 2/4.
+- Progreso: 50%.
 - Ejercicios oficiales: Pendientes.
 - Test oficial: Pendiente.
 - Estado: En curso.

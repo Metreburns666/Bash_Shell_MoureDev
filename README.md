@@ -103,17 +103,18 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 ### Módulo 8 — Scripting
 
 - [Clase 39 — Scripting](Modulo_08_Scripting/Clase_39_Scripting/) — Completada.
-- Clase 40 — Lectura de datos — Pendiente.
+- [Clase 40 — Lectura de datos](Modulo_08_Scripting/Clase_40_Lectura_De_Datos/) — Completada.
 - Clase 41 — Argumentos y parámetros — Pendiente.
 - Clase 42 — Ejercicios: Scripting — Pendiente.
 
-**Estado:** En curso. Progreso: 1/4 clases (25%).
+**Estado:** En curso. Progreso: 2/4 clases (50%).
 
 ## Scripts desarrollados
 
 Directorio destinado a almacenar los scripts personales desarrollados durante el curso.
 
 - [script.sh](Scripts/script.sh) — Primer script en Bash (Clase 39).
+- [read_script.sh](Scripts/read_script.sh) — Lectura interactiva de datos (Clase 40).
 
 ## Recursos oficiales
 
@@ -128,9 +129,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 08/12/2026.
-- Clases completadas: 39.
+- Clases completadas: 40.
 - Módulos completados: 7.
 - Evaluaciones aprobadas: 7.
-- Última clase completada: Clase 39 — Scripting.
+- Última clase completada: Clase 40 — Lectura de datos.
 - Estado general: En curso.
 
