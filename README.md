@@ -126,6 +126,19 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 **Estado:** Finalizado. Ejercicios completados 10/10 y test oficial 10/10 (100%).
 
+### Módulo 11 — Extras
+
+- [Clase 50 — Características principales de Warp](Modulo_11_Extras/Clase_50_Caracteristicas_Principales_De_Warp/) — Completada.
+- [Clase 51 — Zsh](Modulo_11_Extras/Clase_51_Zsh/) — Completada.
+
+**Estado:** Finalizado. Contenido teórico y demostrativo completado.
+
+### Evaluación final
+
+- Despedida — Pendiente.
+- Examen final — Pendiente.
+- Encuesta — Pendiente.
+
 ## Scripts de ejemplos básicos
 
 - [hola_mundo.sh](Modulo_02_Primeros_Pasos/Clase_05_Hola_Mundo/hola_mundo.sh) — Clase 05.
@@ -162,12 +175,12 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 49.
-- Módulos completados: 10.
+- Clases completadas: 51.
+- Módulos completados: 11.
 - Evaluaciones aprobadas: 10.
 - Scripts personales desarrollados: 7.
 - Scripts de ejercicios oficiales: 20.
 - Scripts de ejemplos básicos: 3.
 - Scripts totales: 30.
-- Última clase completada: Clase 49 — Ejercicios: Cron Jobs.
-- Estado general: En curso.
+- Última clase completada: Clase 51 — Zsh.
+- Estado general: Módulos formativos finalizados. Evaluación final pendiente.
