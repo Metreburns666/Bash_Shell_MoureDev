@@ -112,12 +112,12 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 ### Módulo 9 — Lógica
 
 - [Clase 43 — Condicionales](Modulo_09_Logica/Clase_43_Condicionales/) — Completada.
-- Clase 44 — Bucles — Pendiente.
+- [Clase 44 — Bucles](Modulo_09_Logica/Clase_44_Bucles/) — Completada.
 - Clase 45 — Funciones — Pendiente.
 - Clase 46 — Manejo básico de errores — Pendiente.
 - Clase 47 — Ejercicios: Lógica — Pendiente.
 
-**Estado:** En curso (20%).
+**Estado:** En curso (40%).
 
 ## Scripts desarrollados
 
@@ -127,6 +127,7 @@ Directorio destinado a almacenar los scripts personales desarrollados durante el
 - [read_script.sh](Scripts/read_script.sh) — Lectura interactiva de datos (Clase 40).
 - [params_script.sh](Scripts/params_script.sh) — Argumentos y parámetros (Clase 41).
 - [conditionals_script.sh](Scripts/conditionals_script.sh) — Condicionales interactivos (Clase 43).
+- [loops_script.sh](Scripts/loops_script.sh) — Bucles y control de iteraciones (Clase 44).
 
 ## Recursos oficiales
 
@@ -140,9 +141,9 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 ## Progreso
 
 - Fecha de inicio: 30/11/2026.
-- Última actualización: 08/12/2026.
-- Clases completadas: 43.
+- Última actualización: 09/12/2026.
+- Clases completadas: 44.
 - Módulos completados: 8.
 - Evaluaciones aprobadas: 8.
-- Última clase completada: Clase 43 — Condicionales.
+- Última clase completada: Clase 44 — Bucles.
 - Estado general: En curso.

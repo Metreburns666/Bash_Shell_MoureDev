@@ -9,7 +9,7 @@ funciones y manejo básico de errores.
 ## Contenido del módulo
 
 - [x] [Clase 43 — Condicionales](Clase_43_Condicionales/)
-- [ ] Clase 44 — Bucles.
+- [x] [Clase 44 — Bucles](Clase_44_Bucles/)
 - [ ] Clase 45 — Funciones.
 - [ ] Clase 46 — Manejo básico de errores.
 - [ ] Clase 47 — Ejercicios: Lógica.
@@ -39,6 +39,13 @@ funciones y manejo básico de errores.
 - Evaluación de estados de salida.
 - Validación de diferentes ramas condicionales.
 - Integración de condicionales con lectura de datos.
+- Bucle for y recorrido de listados.
+- Recorrido de archivos mediante wildcards.
+- Bucle while.
+- Bucle until.
+- Incremento aritmético de contadores.
+- Control de iteraciones mediante break y continue.
+- Integración de bucles y condicionales.
 
 ## Scripts desarrollados
 
@@ -46,13 +53,14 @@ Los scripts personales se almacenan en el directorio Scripts,
 ubicado en la raíz del repositorio.
 
 - [conditionals_script.sh](../Scripts/conditionals_script.sh) — Condicionales interactivos.
+- [loops_script.sh](../Scripts/loops_script.sh) — Bucles y control de iteraciones.
 
 ## Progreso
 
 - Fecha de inicio: 08/12/2026.
-- Última actualización: 08/12/2026.
-- Clases completadas: 1/5.
-- Progreso: 20%.
+- Última actualización: 09/12/2026.
+- Clases completadas: 2/5.
+- Progreso: 40%.
 - Ejercicios oficiales: Pendientes.
 - Test oficial: Pendiente.
 - Estado: En curso.
