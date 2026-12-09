@@ -114,10 +114,10 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 - [Clase 43 — Condicionales](Modulo_09_Logica/Clase_43_Condicionales/) — Completada.
 - [Clase 44 — Bucles](Modulo_09_Logica/Clase_44_Bucles/) — Completada.
 - [Clase 45 — Funciones](Modulo_09_Logica/Clase_45_Funciones/) — Completada.
-- Clase 46 — Manejo básico de errores — Pendiente.
+- [Clase 46 — Manejo básico de errores](Modulo_09_Logica/Clase_46_Manejo_Basico_De_Errores/) — Completada.
 - Clase 47 — Ejercicios: Lógica — Pendiente.
 
-**Estado:** En curso (60%).
+**Estado:** En curso (80%).
 
 ## Scripts desarrollados
 
@@ -129,6 +129,7 @@ Directorio destinado a almacenar los scripts personales desarrollados durante el
 - [conditionals_script.sh](Scripts/conditionals_script.sh) — Condicionales interactivos (Clase 43).
 - [loops_script.sh](Scripts/loops_script.sh) — Bucles y control de iteraciones (Clase 44).
 - [functions_script.sh](Scripts/functions_script.sh) — Funciones y ámbito de variables (Clase 45).
+- [errors_script.sh](Scripts/errors_script.sh) — Manejo básico de errores (Clase 46).
 
 ## Recursos oficiales
 
@@ -143,8 +144,8 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 45.
+- Clases completadas: 46.
 - Módulos completados: 8.
 - Evaluaciones aprobadas: 8.
-- Última clase completada: Clase 45 — Funciones.
+- Última clase completada: Clase 46 — Manejo básico de errores.
 - Estado general: En curso.
