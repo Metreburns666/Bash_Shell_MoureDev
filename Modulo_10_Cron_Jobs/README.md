@@ -8,6 +8,7 @@ en Linux mediante Cron y crontab.
 ## Contenido del módulo
 
 - [x] [Clase 48 — Cron Jobs](Clase_48_Cron_Jobs/)
+- [x] [Clase 49 — Ejercicios: Cron Jobs](Clase_49_Ejercicios_Cron_Jobs/)
 
 ## Objetivos
 
@@ -36,11 +37,15 @@ en Linux mediante Cron y crontab.
 
 No se desarrollaron nuevos scripts personales durante la Clase 48.
 
+- [Scripts de referencia de la Clase 49](Clase_49_Ejercicios_Cron_Jobs/Scripts/) — 10 scripts.
+
 ## Progreso
 
 - Fecha de inicio: 09/12/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 1.
+- Clases completadas: 2/2.
 - Práctica de la Clase 48: Exitosa.
-- Test oficial: Pendiente.
-- Estado: En curso.
+- Ejercicios oficiales: 10/10 completados.
+- Test oficial: 10/10 (100%).
+- Progreso: 100%.
+- Estado: Finalizado.

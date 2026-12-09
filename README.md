@@ -122,8 +122,15 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 ### Módulo 10 — Cron Jobs
 
 - [Clase 48 — Cron Jobs](Modulo_10_Cron_Jobs/Clase_48_Cron_Jobs/) — Completada.
+- [Clase 49 — Ejercicios: Cron Jobs](Modulo_10_Cron_Jobs/Clase_49_Ejercicios_Cron_Jobs/) — Completada.
 
-**Estado:** En curso. Práctica de la Clase 48 completada satisfactoriamente.
+**Estado:** Finalizado. Ejercicios completados 10/10 y test oficial 10/10 (100%).
+
+## Scripts de ejemplos básicos
+
+- [hola_mundo.sh](Modulo_02_Primeros_Pasos/Clase_05_Hola_Mundo/hola_mundo.sh) — Clase 05.
+- [comandos_orientacion.sh](Modulo_02_Primeros_Pasos/Clase_06_Comandos_Orientacion/comandos_orientacion.sh) — Clase 06.
+- [navegacion.sh](Modulo_02_Primeros_Pasos/Clase_07_Comandos_Navegacion/navegacion.sh) — Clase 07.
 
 ## Scripts desarrollados
 
@@ -140,6 +147,7 @@ Directorio destinado a almacenar los scripts personales desarrollados durante el
 ## Scripts de ejercicios oficiales
 
 - [Ejercicios del Módulo 9 — Lógica](Modulo_09_Logica/Clase_47_Ejercicios_Logica/Scripts/) — 10 scripts de referencia.
+- [Ejercicios del Módulo 10 — Cron Jobs](Modulo_10_Cron_Jobs/Clase_49_Ejercicios_Cron_Jobs/Scripts/) — 10 scripts de referencia.
 
 ## Recursos oficiales
 
@@ -154,11 +162,12 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 48.
-- Módulos completados: 9.
-- Evaluaciones aprobadas: 9.
+- Clases completadas: 49.
+- Módulos completados: 10.
+- Evaluaciones aprobadas: 10.
 - Scripts personales desarrollados: 7.
-- Scripts de ejercicios oficiales: 10.
-- Scripts totales: 17.
-- Última clase completada: Clase 48 — Cron Jobs.
+- Scripts de ejercicios oficiales: 20.
+- Scripts de ejemplos básicos: 3.
+- Scripts totales: 30.
+- Última clase completada: Clase 49 — Ejercicios: Cron Jobs.
 - Estado general: En curso.
