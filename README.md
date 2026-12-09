@@ -115,9 +115,9 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 - [Clase 44 — Bucles](Modulo_09_Logica/Clase_44_Bucles/) — Completada.
 - [Clase 45 — Funciones](Modulo_09_Logica/Clase_45_Funciones/) — Completada.
 - [Clase 46 — Manejo básico de errores](Modulo_09_Logica/Clase_46_Manejo_Basico_De_Errores/) — Completada.
-- Clase 47 — Ejercicios: Lógica — Pendiente.
+- [Clase 47 — Ejercicios: Lógica](Modulo_09_Logica/Clase_47_Ejercicios_Logica/) — Completada.
 
-**Estado:** En curso (80%).
+**Estado:** Finalizado. Ejercicios completados 10/10 según confirmación del estudiante y test oficial 10/10 (100%).
 
 ## Scripts desarrollados
 
@@ -130,6 +130,10 @@ Directorio destinado a almacenar los scripts personales desarrollados durante el
 - [loops_script.sh](Scripts/loops_script.sh) — Bucles y control de iteraciones (Clase 44).
 - [functions_script.sh](Scripts/functions_script.sh) — Funciones y ámbito de variables (Clase 45).
 - [errors_script.sh](Scripts/errors_script.sh) — Manejo básico de errores (Clase 46).
+
+## Scripts de ejercicios oficiales
+
+- [Ejercicios del Módulo 9 — Lógica](Modulo_09_Logica/Clase_47_Ejercicios_Logica/Scripts/) — 10 scripts de referencia.
 
 ## Recursos oficiales
 
@@ -144,8 +148,11 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 
 - Fecha de inicio: 30/11/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 46.
-- Módulos completados: 8.
-- Evaluaciones aprobadas: 8.
-- Última clase completada: Clase 46 — Manejo básico de errores.
+- Clases completadas: 47.
+- Módulos completados: 9.
+- Evaluaciones aprobadas: 9.
+- Scripts personales desarrollados: 7.
+- Scripts de ejercicios oficiales: 10.
+- Scripts totales: 17.
+- Última clase completada: Clase 47 — Ejercicios: Lógica.
 - Estado general: En curso.

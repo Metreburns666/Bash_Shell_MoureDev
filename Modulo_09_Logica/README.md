@@ -12,8 +12,8 @@ funciones y manejo básico de errores.
 - [x] [Clase 44 — Bucles](Clase_44_Bucles/)
 - [x] [Clase 45 — Funciones](Clase_45_Funciones/)
 - [x] [Clase 46 — Manejo básico de errores](Clase_46_Manejo_Basico_De_Errores/)
-- [ ] Clase 47 — Ejercicios: Lógica.
-- [ ] Test oficial de conocimientos.
+- [x] [Clase 47 — Ejercicios: Lógica](Clase_47_Ejercicios_Logica/)
+- [x] Test oficial de conocimientos.
 
 ## Objetivos
 
@@ -67,12 +67,19 @@ ubicado en la raíz del repositorio.
 - [functions_script.sh](../Scripts/functions_script.sh) — Funciones y ámbito de variables.
 - [errors_script.sh](../Scripts/errors_script.sh) — Manejo básico de errores.
 
+## Ejercicios oficiales
+
+- [Documentación y resoluciones](Clase_47_Ejercicios_Logica/README.md).
+- [Scripts de referencia](Clase_47_Ejercicios_Logica/Scripts/).
+- Scripts de ejercicios: 10.
+- Calificación práctica numérica: No disponible.
+
 ## Progreso
 
 - Fecha de inicio: 08/12/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 4/5.
-- Progreso: 80%.
-- Ejercicios oficiales: Pendientes.
-- Test oficial: Pendiente.
-- Estado: En curso.
+- Clases completadas: 5/5.
+- Progreso: 100%.
+- Ejercicios oficiales: Completados (10/10 según confirmación del estudiante).
+- Test oficial: Aprobado (10/10 — 100%).
+- Estado: Finalizado.
