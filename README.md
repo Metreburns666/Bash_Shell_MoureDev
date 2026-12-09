@@ -2,6 +2,22 @@
 
 Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comandos desde Cero, impartido por Brais Moure (MoureDev).
 
+## Estado del curso
+
+**Finalizado, aprobado y certificado.**
+
+| Indicador | Resultado |
+|---|---|
+| Fecha de inicio | 30/11/2026 |
+| Fecha de finalización | 09/12/2026 |
+| Clases completadas | 51/51 |
+| Módulos completados | 11/11 |
+| Progreso formativo | 100% |
+| Tests oficiales de módulos aprobados | 10/10 |
+| Examen final | 30/30 (100%) |
+| Certificación oficial | Obtenida |
+| Scripts versionados | 30 |
+
 ## Objetivos
 
 - Comprender los fundamentos de Bash y Shell.
@@ -135,9 +151,27 @@ Repositorio de aprendizaje del curso de Bash/Shell, Terminal y Línea de Comando
 
 ### Evaluación final
 
-- Despedida — Pendiente.
-- Examen final — Pendiente.
-- Encuesta — Pendiente.
+- Despedida — Completada.
+- Examen final — Aprobado.
+- Preguntas correctas: 30/30.
+- Preguntas incorrectas: 0.
+- Calificación final: 100%.
+- Encuesta y feedback — Completados.
+- Certificación oficial — Obtenida.
+
+**Estado:** Curso finalizado, aprobado y certificado.
+
+## Certificación oficial
+
+- Estudiante: Lucas Metrebian.
+- Institución: MoureDev Campus.
+- Curso: Bash/Shell, terminal y línea de comandos desde cero.
+- Fecha de emisión: 09/12/2026.
+- Estado: Certificado de finalización obtenido.
+
+El certificado acredita el cumplimiento de todos los requisitos
+del curso y la adquisición de conocimientos fundamentales
+de Bash/Shell, línea de comandos y scripting.
 
 ## Scripts de ejemplos básicos
 
@@ -162,6 +196,27 @@ Directorio destinado a almacenar los scripts personales desarrollados durante el
 - [Ejercicios del Módulo 9 — Lógica](Modulo_09_Logica/Clase_47_Ejercicios_Logica/Scripts/) — 10 scripts de referencia.
 - [Ejercicios del Módulo 10 — Cron Jobs](Modulo_10_Cron_Jobs/Clase_49_Ejercicios_Cron_Jobs/Scripts/) — 10 scripts de referencia.
 
+## Competencias adquiridas
+
+- Configuración y utilización de entornos Linux mediante WSL y Ubuntu.
+- Navegación y administración del sistema de archivos.
+- Manipulación, búsqueda y procesamiento de archivos.
+- Uso de redirecciones, pipes y variables de entorno.
+- Edición de archivos mediante Nano y Vim.
+- Administración de usuarios y permisos.
+- Gestión de procesos, trabajos, historial y alias.
+- Desarrollo de scripts mediante Bash.
+- Lectura interactiva de datos y procesamiento de argumentos.
+- Implementación de condicionales, bucles y funciones.
+- Manejo básico de errores y códigos de salida.
+- Automatización de tareas mediante Cron Jobs.
+- Configuración de Warp e introducción a Zsh.
+- Documentación técnica y control de versiones mediante Git y GitHub.
+
+Estos conocimientos constituyen una base para el desarrollo
+Backend, la automatización de tareas y el trabajo en
+entornos Linux, Cloud y DevOps.
+
 ## Recursos oficiales
 
 - [Curso oficial de MoureDev](https://campus.mouredev.pro/courses/bash-desde-cero)
@@ -174,13 +229,19 @@ Este repositorio contiene apuntes personales, ejemplos, ejercicios y prácticas 
 ## Progreso
 
 - Fecha de inicio: 30/11/2026.
+- Fecha de finalización: 09/12/2026.
 - Última actualización: 09/12/2026.
-- Clases completadas: 51.
-- Módulos completados: 11.
-- Evaluaciones aprobadas: 10.
+- Días de formación: 10 (días calendario, inclusive).
+- Clases completadas: 51/51.
+- Módulos completados: 11/11.
+- Progreso formativo: 100%.
+- Tests oficiales de módulos aprobados: 10/10.
+- Examen final aprobado: 30/30 (100%).
+- Encuesta y feedback: Completados.
+- Certificación oficial: Obtenida.
 - Scripts personales desarrollados: 7.
 - Scripts de ejercicios oficiales: 20.
 - Scripts de ejemplos básicos: 3.
 - Scripts totales: 30.
-- Última clase completada: Clase 51 — Zsh.
-- Estado general: Módulos formativos finalizados. Evaluación final pendiente.
+- Última clase formativa: Clase 51 — Zsh.
+- Estado general: Curso finalizado, aprobado y certificado.
